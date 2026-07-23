@@ -1,0 +1,16 @@
+# Secrets & credentials — never commit these
+credentials.json
+token.json
+.env
+
+# Local database
+finance.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+.claude/
+

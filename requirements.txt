@@ -1,0 +1,17 @@
+# Gmail API (OAuth desktop flow)
+google-api-python-client>=2.100
+google-auth>=2.23
+google-auth-oauthlib>=1.1
+
+# Claude API — receipt extraction (vision + text) and the text-to-SQL chatbot
+anthropic>=0.40
+
+# Config
+python-dotenv>=1.0
+
+# Data + dashboard
+streamlit>=1.30
+pandas>=2.0
+plotly>=5.18
+pydantic>=2.5
+python-dateutil>=2.8
