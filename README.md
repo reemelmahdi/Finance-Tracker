@@ -292,3 +292,5 @@ To force a fresh re-extraction, delete `finance.db` and re-ingest.
   rejected before hitting the database.
 - Extraction sends receipt content (image bytes / email text) to the Anthropic
   API; nothing is sent anywhere else.
+
+This is to test PR.
